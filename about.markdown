@@ -5,4 +5,4 @@ permalink: /about/
 
 ## 소개
 
-iOS, Flutter 개발자. 도피 성향으로 책을 읽는 사람.
+개발자. 도피 성향으로 책을 읽고 비정기적으로 글을 씁니다. She/her.
